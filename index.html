@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>Daun Kopi</title>
+</head>
+<body class="bg-[#F7F1E6] text-[#2A211C]">
+    <div class="flex flex-col md:flex-row items-center justify-between gap-1 px-4 md:px-8 py-2 bg-[#1F3D2F] text-[#F7F1E6] text-sm">
+        <p>Good Coffee, Good Mood</p>
+        <p class="flex items-center gap-2"><i data-lucide="clock" class="w-4 h-4"></i>Mon-Sun: 7:00 AM - 9:00 PM</p>
+    </div>
+
+        <header class="md:sticky top-0 z-10 flex flex-col md:flex-row justify-between items-center gap-3 px-4 md:px-8 py-4 bg-[#F7F1E6]">
+            <a href="#home" class="flex items-center gap-2 text-2xl font-bold text-[#1F3D2F]"><i data-lucide="leaf"></i>Daun Kopi
+                </a>
+
+            <nav>
+                <ul class="flex flex-wrap justify-center gap-4 md:gap-8">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <a href="#menu" class="bg-[#1F3D2F] text-white px-5 py-2 rounded-full">Order Online</a>
+        </header>
+
+        <main>
+            <section id="home" class="overflow-hidden flex flex-col md:flex-row justify-between items-center gap-10 px-4 md:px-8 py-10 md:py-16">
+                <div class="max-w-xl">
+                    <p class="text-[#C9793F] text-xl italic">Welcome to Daun Kopi</p>
+                    <h1 class="text-4xl md:text-6xl font-bold text-[#1F3D2F] my-4"> Good Coffee, Great Moments</h1>
+                    <p class="mb-8">Lorem ipsum dolor sit amet consectetur adipisicing elit. Iusto ipsam officia eum molestiae eligendi omnis nostrum facere quae neque consectetur quibusdam doloribus minus vel et repellat, accusamus est adipisci consequuntur.
+                        <em>Your perfect daily escape.</em>
+                    </p>
+                    <a href="#menu" class="inline-block bg-[#1F3D2F] text-white px-6 py-3 rounded-full">View Our Menu</a>
+                </div>
+
+                <img src="image/hero.jpg" alt="Fresh Coffee" class="w-64 h-64 md:w-[420px] md:h-[420px] object-cover rounded-full shadow-2xl animate-[spin_40s_linear_infinite]">
+            </section>
+
+            <section id="about" class="grid grid-cols-1 md:grid-cols-3 gap-8 px-4 md:px-8 py-12 text-center bg-[#E3EADB]">
+                <i data-lucide="leaf" class="col-span-full mx-auto -mb-6 w-10 h-10 text-[#C9793F]"></i>
+                <h2 class="col-span-full text-4xl font-bold text-[#1F3D2F]">Why Choose Us?</h2>
+
+                <article class="flex flex-col bg-white rounded-2xl overflow-hidden shadow pb-6 transition hover:-translate-y-2 hover:shadow-xl">
+                    <img src="image/cappuccino.jpg" alt="Secangkir cappuccino" class="w-full h-56 object-cover">
+                    <i data-lucide="coffee" class="mx-auto mt-4 w-8 h-8 text-[#C9793F]"></i>
+                    <h3 class="text-xl font-bold mt-4">Quality Coffee</h3>
+                    <p class="px-6 my-3">We source the finest beans and brew every cup to perfection</p>
+                    <a href="#menu" class="mt-auto self-center bg-[#1F3D2F] text-white text-sm px-5 py-2 rounded-full">Learn More</a>
+                </article>
+
+                <article class="flex flex-col bg-white rounded-2xl overflow-hidden shadow pb-6 transition hover:-translate-y-2 hover:shadow-xl">
+                    <img src="image/cake.jpg" alt="Sepotong kue" class="w-full h-56 object-cover">
+                    <i data-lucide="cake-slice" class="mx-auto mt-4 w-8 h-8 text-[#C9793F]"></i>
+                    <h3 class="text-xl font-bold mt-4">Fresh &amp; Delicious</h3>
+                    <p class="px-6 my-3">Everything is made fresh daily.</p>
+                    <a href="#menu" class="mt-auto self-center bg-[#1F3D2F] text-white text-sm px-5 py-2 rounded-full">Learn More</a>
+                </article>
+
+                <article class="flex flex-col bg-white rounded-2xl overflow-hidden shadow pb-6 transition hover:-translate-y-2 hover:shadow-xl">
+                    <img src="image/interior.jpg" alt="Sebuah interior" class="w-full h-56 object-cover">
+                    <i data-lucide="armchair" class="mx-auto mt-4 w-8 h-8 text-[#C9793F]"></i>
+                    <h3 class="text-xl font-bold mt-4">Cozy Atmosphere</h3>
+                    <p class="px-6 my-3">A warm space to relax, work, or catch up.</p>
+                    <a href="#menu" class="mt-auto self-center bg-[#1F3D2F] text-white text-sm px-5 py-2 rounded-full">Learn More</a>
+                </article>
+            </section>
+
+            <section id="menu" class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-8 px-4 md:px-8 py-12 text-center bg-[#F4E3D0]">
+                <i data-lucide="coffee" class="col-span-full mx-auto -mb-2 w-10 h-10 text-[#C9793F]"></i>
+                <h2 class="col-span-full text-4xl font-bold text-[#1F3D2F]">Our Menu</h2>
+
+                <div class="col-span-full flex flex-wrap justify-center gap-2">
+                    <button type="button" data-filter="all" class="inline-flex items-center gap-2 border border-[#1F3D2F] px-4 py-2 rounded-full cursor-pointer hover:bg-[#1F3D2F] hover:text-white">
+                            <i data-lucide="layout-grid" class="inline w-4 h-4 mr-1"></i> All
+                        </button>
+                    <button type="button" data-filter="coffee" class="inline-flex items-center gap-2 border border-[#1F3D2F] px-4 py-2 rounded-full cursor-pointer hover:bg-[#1F3D2F] hover:text-white">
+                            <i data-lucide="coffee" class="inline w-4 h-4 mr-1"></i> Coffee
+                        </button>
+                    <button type="button" data-filter="non-coffee" class="inline-flex items-center gap-2 border border-[#1F3D2F] px-4 py-2 rounded-full cursor-pointer hover:bg-[#1F3D2F] hover:text-white">
+                            <i data-lucide="cup-soda" class="inline w-4 h-4 mr-1"></i> Non-Coffee
+                        </button>
+                    <button type="button" data-filter="food" class="inline-flex items-center gap-2 border border-[#1F3D2F] px-4 py-2 rounded-full cursor-pointer hover:bg-[#1F3D2F] hover:text-white">
+                        <i data-lucide="croissant" class="inline w-4 h-4 mr-1"></i> Food
+                        </button>
+                </div>
+
+                <article data-kategori="coffee" class="bg-white rounded-2xl overflow-hidden shadow pb-4 transition hover:-translate-y-2">
+                    <img src="image/cappuccino.jpg" alt="Cappuccino" class="w-full h-36 md:h-64 object-cover">
+                    <h3 class="text-lg font-bold mt-3">Cappuccino</h3>
+                    <p class="text-[#C9793F] font-bold">$3.50</p>
+                </article>
+
+                <article data-kategori="coffee" class="bg-white rounded-2xl overflow-hidden shadow pb-4 transition hover:-translate-y-2">
+                    <img src="image/latte.jpg" alt="Iced Latte" class="w-full h-36 md:h-64 object-cover">
+                    <h3  class="text-lg font-bold mt-3">Iced Latte</h3>
+                    <p class="text-[#C9793F] font-bold">$4.00</p>
+                </article>
+
+                <article data-kategori="non-coffee" class="bg-white rounded-2xl overflow-hidden shadow pb-4 transition hover:-translate-y-2">
+                    <img src="image/matcha.jpg" alt="Matcha Latte" class="w-full h-36 md:h-64 object-cover">
+                    <h3  class="text-lg font-bold mt-3">Matcha Latte</h3>
+                    <p class="text-[#C9793F] font-bold">$4.50</p>
+                </article>
+
+                <article data-kategori="non-coffee" class="bg-white rounded-2xl overflow-hidden shadow pb-4 transition hover:-translate-y-2">
+                    <img src="image/cokelat.jpg" alt="Chocolate" class="w-full h-36 md:h-64 object-cover">
+                    <h3  class="text-lg font-bold mt-3">Chocolate</h3>
+                    <p class="text-[#C9793F] font-bold">$4.00</p>
+                </article>
+
+                <article data-kategori="food" class="bg-white rounded-2xl overflow-hidden shadow pb-4 transition hover:-translate-y-2">
+                    <img src="image/croissant.jpg" alt="Butter Croissant" class="w-full h-36 md:h-64 object-cover">
+                    <h3  class="text-lg font-bold mt-3">Butter Croissant</h3>
+                    <p class="text-[#C9793F] font-bold">$3.00</p>
+                </article>
+
+                <article data-kategori="food" class="bg-white rounded-2xl overflow-hidden shadow pb-4 transition hover:-translate-y-2">
+                    <img src="image/cake.jpg" alt="Chocolate Cake" class="w-full h-36 md:h-64 object-cover">
+                    <h3  class="text-lg font-bold mt-3">Chocolate Cake</h3>
+                    <p class="text-[#C9793F] font-bold">$4.50</p>
+                </article>
+            </section>
+
+            <section id="gallery" class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center px-4 md:px-8 py-12 bg-[#E3EADB]">
+                <div>
+                    <h2 class="text-4xl font-bold text-[#1F3D2F]">Visit Us Today</h2>
+                    <!-- Hiasan garis, dan daun -->
+                    <div class="flex items-center gap-3 mt-3 text-[#C9793F]">
+                        <span class="w-16 h-px bg-[#C9793F]"></span>
+                        <i data-lucide="leaf" class="w-4 h-4"></i>
+                        <span class="w-16 h-px bg-[#C9793F]"></span>
+                    </div>
+                        <p class="my-4">Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel temporibus optio, eos, aperiam earum, cupiditate ullam ducimus reprehenderit exercitationem velit adipisci accusamus nulla? Vitae, laudantium facilis aspernatur suscipit modi perspiciatis.</p>
+                        <p id="status" class="font-bold mb-6"></p>
+                        <a href="#contact" class="inline-block bg-[#1F3D2F] text-white px-6 py-3 rounded-full">Find Our Location</a>
+                </div>
+                <div class="grid grid-cols-2 gap-4 pb-8">
+                    <img src="image/interior.jpg" alt="Suasana kedai" class="w-full h-80 object-cover rounded-2xl">
+                    <img src="image/barista.jpg" alt="Barista menuang susu" class="w-full h-80 object-cover rounded-2xl translate-y-8">
+                </div>
+            </section>
+        </main>
+
+            <footer id="contact" class="grid grid-cols-1 md:grid-cols-3 gap-8 px-4 md:px-8 pt-12 pb-6 bg-[#1F3D2F] text-[#F7F1E6]">
+                <div>
+                    <h2 class="text-2xl font-bold">Daun Kopi</h2>
+                    <p class="mt-2">Crafting happiness, one cup at a time.</p>
+                </div>
+
+                <div class="min-w-0">
+                    <h3 class="text-lg font-bold mb-3">Stay in the Loop</h3>
+                    <form class="flex flex-col md:flex-row gap-2">
+                        <label for="email" class="sr-only">Email</label>
+                        <input type="email" id="email" placeholder="Your email" required class="w-full md:win-w-0 md:flex-1 bg-white text-[#2A211C] px-4 py-2 rounded-full">
+                        <button type="submit" class="bg-[#C9793F] text-white px-5 py-2 rounded-full cursor-pointer">Subscribe</button>
+                    </form>
+                </div>
+
+                <div>
+                    <h3 class="text-lg font-bold mb-3">Follow Us</h3>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-[#C9793F]">Instagram</a>
+                        <a href="#" class="hover:text-[#C9793F]">Facebook</a>
+                        <a href="#" class="hover:text-[#C9793F]">TikTok</a>
+                    </div>
+                </div>
+                <p class="col-span-full text-center text-sm border-t border-white/20 pt-4">&copy;2026 Daun Kopi. All rights reserved.</p>
+            </footer>
+
+            <script src="https://cdn.jsdelivr.net/npm/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+            <script>lucide.createIcons();</script>
+            <script src="javascript/script.js"></script>
+
+</body>
+</html>
